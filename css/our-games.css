@@ -1,19 +1,54 @@
-.game-overlay {
+.game-card {
     font-family: "Chakra Petch", sans-serif;
     font-size: 12px;
     font-weight: 700;
     line-height: 16px;
-    /* background-color: rgba(0, 0, 0, 0.7); */
-    /* border-radius: 1rem; */
+    color: #f1f1f1;
+    border: 2px solid transparent;
+    transition: border-color 0.3s ease;
+}
 
-    display: flex;
+.game-card:hover {
+    border-color: var(--secondary-color);
+}
+
+.game-overlay {
+    background: linear-gradient(to top, rgba(203, 254, 28, 0.9), transparent 30%);
     opacity: 0;
-    inset: 0;
-    overflow: hidden;
-    transition: opacity 0.3s ease;
+    transition: all 0.3s ease;
 }
 
 .game-card:hover .game-overlay {
     opacity: 1;
-    /* border: 2px solid var(--secondary-color); */
+}
+
+.service-card {
+    background-color: #1a1a1a;
+    border: 1px solid #2a2a2a;
+    transition: all 0.5s ease;
+}
+
+.service-card:hover {
+    border-color: var(--secondary-color);
+}
+
+.service-icon {
+    width: 65px;
+    height: 65px;
+    background-color: #1a2233;
+    font-family: "Chakra Petch", sans-serif;
+    transition: all 0.5s ease;
+}
+
+.service-icon i {
+    color: var(--secondary-color);
+}
+
+.service-card:hover .service-icon {
+    color: black;
+    background-color: var(--secondary-color);
+}
+
+.service-card:hover .service-icon i {
+    color: black;
 }

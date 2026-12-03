@@ -5,15 +5,15 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
         href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@300;400;500;600;700&family=Days+One&display=swap"
-        rel="stylesheet">
+        rel="stylesheet" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
         integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
-        crossorigin="anonymous" referrerpolicy="no-referrer">
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link rel="stylesheet" href="css/all.css" />
     <title>Game Arena</title>
 </head>
@@ -73,8 +73,8 @@
                         </h1>
 
                         <p class="">
-                            Join millions of gamers worldwide in the most competitive eSports tournaments. Experience
-                            next-level gaming with
+                            Join millions of gamers worldwide in the most competitive
+                            eSports tournaments. Experience next-level gaming with
                             cutting-edge technology and endless possibilities.
                         </p>
 
@@ -85,117 +85,303 @@
                     </div>
 
                     <div class="hero-img col-md-6 d-flex justify-content-center align-items-center">
-                        <img src="/imgs/hero/hero-img.png" class=" border-4 rounded-3" alt="Hero Image">
+                        <img src="/imgs/hero/hero-img.png" class="border-4 rounded-3" alt="Hero Image" />
                     </div>
                 </div>
             </div>
         </section>
 
-
-
         <section id="our-games">
-
             <div class="container-fluid">
-                <header class="text-center  mb-4 mb-lg-5">
+                <header class="text-center mb-4 mb-lg-5">
                     <h5 class="text-uppercase d-flex align-items-center justify-content-center gap-3">
                         our games
                     </h5>
-                    <p class="text-capitalize">
-                        Our Latest Games
-                    </p>
+                    <p class="text-capitalize">Our Latest Games</p>
                 </header>
 
                 <div id="carouselExample" class="carousel slide">
                     <div class="carousel-inner">
                         <div class="carousel-item active">
-                            <div class="d-flex align-items-center justify-content-center gap-4 py-4">
-
-                                <div class="col-3 position-relative rounded-5 game-card">
-                                    <img src="/imgs/games/g1.png" class=" w-100 rounded-5" alt="">
-                                    <div class="position-absolute d-flex flex-column justify-content-between game-overlay">
-                                        <div class="d-flex">
-                                            <p class="p-4 text-uppercase "><i class="fa-solid fa-trophy px-3"></i> sports</p>
-                                            <p class="p-4 text-uppercase "><i class="fa-solid fa-rocket px-3"></i> LEAGUE</p>
+                            <div class="row row-cols-1 row-cols-md-3 g-4 py-4">
+                                <!-- game 1 -->
+                                <div class="col">
+                                    <div class="game-card ratio ratio-4x3 rounded-4 overflow-hidden">
+                                        <img src="/imgs/games/g1.png" class="object-fit-cover"
+                                            alt="Epic Gaming League" />
+                                        <div class="game-overlay d-flex flex-column justify-content-between p-4">
+                                            <div class="d-flex gap-2">
+                                                <span class="text-uppercase"><i
+                                                        class="fa-solid fa-trophy me-2"></i>Sports</span>
+                                                <span class="text-uppercase"><i
+                                                        class="fa-solid fa-fire me-2"></i>League</span>
+                                            </div>
+                                            <h3 class="h4 fw-bold text-dark m-0">
+                                                Epic Gaming League
+                                            </h3>
                                         </div>
-                                        <p class="p-4 text-uppercase">Epic Gaming League</p>
                                     </div>
                                 </div>
 
-
-                                <div class="col-3 position-relative">
-                                    <img src="/imgs/games/g2.png" class=" w-100 rounded-5" alt="">
+                                <!-- game 2 -->
+                                <div class="col">
+                                    <div class="game-card ratio ratio-4x3 rounded-4 overflow-hidden">
+                                        <img src="/imgs/games/g2.png" class="object-fit-cover" alt="Space Odyssey" />
+                                        <div class="game-overlay d-flex flex-column justify-content-between p-4">
+                                            <div class="d-flex gap-2">
+                                                <span class="text-uppercase"><i class="fa-solid fa-rocket me-2"></i>
+                                                    FOOTBALL
+                                                </span>
+                                                <span class="text-uppercase">
+                                                    <i class="fa-solid fa-bolt me-2"></i>
+                                                    FANTASY
+                                                </span>
+                                            </div>
+                                            <h3 class="h4 fw-bold text-dark m-0">Shot Striker</h3>
+                                        </div>
+                                    </div>
                                 </div>
-                                <div class="col-3 position-relative">
-                                    <img src="/imgs/games/g3.png" class=" w-100 rounded-5" alt="">
+
+                                <!-- game 3 -->
+                                <div class="col">
+                                    <div class="game-card ratio ratio-4x3 rounded-4 overflow-hidden">
+                                        <img src="/imgs/games/g3.png" class="object-fit-cover" alt="Cyber Warrior" />
+                                        <div class="game-overlay d-flex flex-column justify-content-between p-4">
+                                            <div class="d-flex gap-2">
+                                                <span class=""><i
+                                                        class="fa-solid fa-shield-halved me-2"></i>ACTION</span>
+                                                <span class=""><i class="fa-solid fa-fire me-2"></i>GEFORCE</span>
+                                            </div>
+                                            <h3 class="h4 fw-bold text-dark m-0">
+                                                The Legend of Zelda: Tears of the Kingdom
+                                            </h3>
+                                        </div>
+                                    </div>
                                 </div>
                             </div>
                         </div>
 
                         <div class="carousel-item">
-                            <div class="d-flex align-items-center justify-content-center gap-4 py-4">
-                                <div class="col-3 position-relative">
-                                    <img src="/imgs/games/g4.png" class=" w-100 rounded-5" alt="">
+                            <div class="row row-cols-1 row-cols-md-3 g-4 py-4">
+                                <!-- game 4 -->
+                                <div class="col">
+                                    <div class="game-card ratio ratio-4x3 rounded-4 overflow-hidden">
+                                        <img src="/imgs/games/g4.png" class="object-fit-cover" alt="Dragon Realm" />
+                                        <div class="game-overlay d-flex flex-column justify-content-between p-4">
+                                            <div class="d-flex gap-2">
+                                                <span class=""><i class="fa-solid fa-dragon me-2"></i>RPG</span>
+                                                <span class=""><i class="fa-solid fa-fire me-2"></i>FANTASY</span>
+                                            </div>
+                                            <h3 class="h4 fw-bold text-dark m-0">
+                                                Aetheria Chronicles
+                                            </h3>
+                                        </div>
+                                    </div>
                                 </div>
-                                <div class="col-3 position-relative">
-                                    <img src="/imgs/games/g5.png" class=" w-100 rounded-5" alt="">
+
+                                <!-- game 5 -->
+                                <div class="col">
+                                    <div class="game-card ratio ratio-4x3 rounded-4 overflow-hidden">
+                                        <img src="/imgs/games/g5.png" class="object-fit-cover" alt="Speed Rush" />
+                                        <div class="game-overlay d-flex flex-column justify-content-between p-4">
+                                            <div class="d-flex gap-2">
+                                                <span class=""><i class="fa-solid fa-car-side me-2"></i>Racing</span>
+                                                <span class=""><i class="fa-solid fa-bolt me-2"></i>Fast</span>
+                                            </div>
+                                            <h3 class="h4 fw-bold text-dark m-0">Speed Rush</h3>
+                                        </div>
+                                    </div>
                                 </div>
-                                <div class="col-3 position-relative">
-                                    <img src="/imgs/games/g6.png" class=" w-100 rounded-5" alt="">
+
+                                <!-- game 6 -->
+                                <div class="col">
+                                    <div class="game-card ratio ratio-4x3 rounded-4 overflow-hidden">
+                                        <img src="/imgs/games/g6.png" class="object-fit-cover" alt="Ghost Hunters" />
+                                        <div class="game-overlay d-flex flex-column justify-content-between p-4">
+                                            <div class="d-flex gap-2">
+                                                <span class=""><i class="fa-solid fa-ghost me-2"></i>RACING</span>
+                                                <span class=""><i class="fa-solid fa-fire me-2"></i>SCI-FI</span>
+                                            </div>
+                                            <h3 class="h4 fw-bold text-dark m-0">Cyber Run 2099</h3>
+                                        </div>
+                                    </div>
                                 </div>
                             </div>
                         </div>
 
                         <div class="carousel-item">
-                            <div class="d-flex align-items-center justify-content-center gap-4 py-4">
-                                <div class="col-3 position-relative">
-                                    <img src="/imgs/games/g7.png" class=" w-100 rounded-5" alt="">
+                            <div class="row row-cols-1 row-cols-md-3 g-4 py-4">
+                                <!-- game 7 -->
+                                <div class="col">
+                                    <div class="game-card ratio ratio-4x3 rounded-4 overflow-hidden">
+                                        <img src="/imgs/games/g7.png" class="object-fit-cover" alt="Sniper Strike" />
+                                        <div class="game-overlay d-flex flex-column justify-content-between p-4">
+                                            <div class="d-flex gap-2">
+                                                <span class=""><i class="fa-solid fa-crosshairs me-2"></i>SPORTS</span>
+                                                <span class=""><i class="fa-solid fa-fire me-2"></i>LEAGUE</span>
+                                            </div>
+                                            <h3 class="h4 fw-bold text-dark m-0">
+                                                Epic Gaming League
+                                            </h3>
+                                        </div>
+                                    </div>
                                 </div>
-                                <div class="col-3 position-relative">
-                                    <img src="/imgs/games/g8.png" class=" w-100 rounded-5" alt="">
+
+                                <!-- game 8 -->
+                                <div class="col">
+                                    <div class="game-card ratio ratio-4x3 rounded-4 overflow-hidden">
+                                        <img src="/imgs/games/g8.png" class="object-fit-cover" alt="Chess Masters" />
+                                        <div class="game-overlay d-flex flex-column justify-content-between p-4">
+                                            <div class="d-flex gap-2">
+                                                <span class=""><i class="fa-solid fa-chess-knight me-2"></i>SPACE</span>
+                                                <span class=""><i class="fa-solid fa-trophy me-2"></i>EXPLORATION</span>
+                                            </div>
+                                            <h3 class="h4 fw-bold text-dark m-0">
+                                                Barren alien worlds
+                                            </h3>
+                                        </div>
+                                    </div>
                                 </div>
-                                <div class="col-3 position-relative">
-                                    <img src="/imgs/games/g9.png" class=" w-100 rounded-5" alt="">
+
+                                <!-- game 9 -->
+                                <div class="col">
+                                    <div class="game-card ratio ratio-4x3 rounded-4 overflow-hidden">
+                                        <img src="/imgs/games/g9.png" class="object-fit-cover" alt="Dark Dungeon" />
+                                        <div class="game-overlay d-flex flex-column justify-content-between p-4">
+                                            <div class="d-flex gap-2">
+                                                <span class=""><i class="fa-solid fa-skull me-2"></i>ACTION</span>
+                                                <span class=""><i class="fa-solid fa-fire me-2"></i>FUTURISTIC</span>
+                                            </div>
+                                            <h3 class="h4 fw-bold text-dark m-0">
+                                                Cloveland Quest
+                                            </h3>
+                                        </div>
+                                    </div>
                                 </div>
                             </div>
                         </div>
-
                     </div>
-
                     <div class="d-flex align-items-center justify-content-center gap-4 py-4">
-                        <button class="btn btn-secondary rounded-5" type="button" data-bs-target="#carouselExample"
-                            data-bs-slide="prev">
-                            <i class="fa-solid fa-arrow-left-long small"></i>
+                        <button class="btn btn-secondary rounded-circle" type="button" data-bs-target="#carouselExample"
+                            data-bs-slide="prev" aria-label="Previous">
+                            <i class="fa-solid fa-arrow-left-long"></i>
                         </button>
 
-                        <button class="btn btn-secondary rounded-5" type="button" data-bs-target="#carouselExample"
-                            data-bs-slide="next">
-                            <i class="fa-solid fa-arrow-right-long small"></i>
+                        <button class="btn btn-secondary rounded-circle" type="button" data-bs-target="#carouselExample"
+                            data-bs-slide="next" aria-label="Next">
+                            <i class="fa-solid fa-arrow-right-long"></i>
                         </button>
 
                         <button class="btn btn-secondary text-uppercase" type="button">
                             View All Games
                         </button>
-
                     </div>
                 </div>
             </div>
-
-
         </section>
 
+    <section id="what-we-do">
+        <div class="container-fluid">
+            <header class="text-center mb-4 mb-lg-5">
+                <h5 class="text-uppercase d-flex align-items-center justify-content-center gap-3">
+                    WHAT WE DO
+                </h5>
+                <p class="mx-auto w-50">
+                <p>More Than Just Games</p>
+                <p>We Build <span class="px-" style="color: var(--secondary-color);">Interactive</span> Journeys</p>
+                </p>
+            </header>
+    
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
+                <div class="col">
+                    <div class="service-card ratio ratio-1x1 rounded-5 overflow-hidden">
+                        <div class="d-flex flex-column align-items-center justify-content-center text-center p-4">
+                            <span class="service-icon d-flex align-items-center justify-content-center rounded-4 mb-4">
+                                <i class="fa-solid fa-desktop fs-4"></i>
+                            </span>
+                            <h3 class="fs-5 m-0">PC Game Development</h3>
+                        </div>
+                    </div>
+                </div>
+    
+                <div class="col">
+                    <div class="service-card ratio ratio-1x1 rounded-5 overflow-hidden">
+                        <div class="d-flex flex-column align-items-center justify-content-center text-center p-4">
+                            <span class="service-icon d-flex align-items-center justify-content-center rounded-4 mb-4">
+                                <i class="fa-solid fa-mobile-screen-button fs-4"></i>
+                            </span>
+                            <h3 class="fs-5 m-0">Mobile Game Development</h3>
+                        </div>
+                    </div>
+                </div>
+    
+                <div class="col">
+                    <div class="service-card ratio ratio-1x1 rounded-5 overflow-hidden">
+                        <img src="/imgs/what-we-do-1-DuZnkwGW.png" class="object-fit-cover" alt="Game controller" />
+                    </div>
+                </div>
+    
+                <div class="col">
+                    <div class="service-card ratio ratio-1x1 rounded-5 overflow-hidden">
+                        <div class="d-flex flex-column align-items-center justify-content-center text-center p-4">
+                            <span class="service-icon d-flex align-items-center justify-content-center rounded-4 mb-4">
+                                <i class="fa-solid fa-vr-cardboard fs-4"></i>
+                            </span>
+                            <h3 class="fs-5 m-0">AR/VR Solutions</h3>
+                        </div>
+                    </div>
+                </div>
+    
+                <div class="col">
+                    <div class="service-card ratio ratio-1x1 rounded-5 overflow-hidden">
+                        <div class="d-flex flex-column align-items-center justify-content-center text-center p-4">
+                            <span class="service-icon d-flex align-items-center justify-content-center rounded-4 mb-4">
+                                <i class="fa-solid fa-pen-ruler fs-4"></i>
+                            </span>
+                            <h3 class="fs-5 m-0">Game Design</h3>
+                        </div>
+                    </div>
+                </div>
+    
+                <div class="col">
+                    <div class="service-card ratio ratio-1x1 rounded-5 overflow-hidden">
+                        <img src="/imgs/what-we-do-2-DVAo6agz.png" class="object-fit-cover" alt="Game character" />
+                    </div>
+                </div>
+    
+                <div class="col">
+                    <div class="service-card ratio ratio-1x1 rounded-5 overflow-hidden">
+                        <div class="d-flex flex-column align-items-center justify-content-center text-center p-4">
+                            <span class="service-icon d-flex align-items-center justify-content-center rounded-4 mb-4">
+                                <i class="fa-solid fa-cube fs-4"></i>
+                            </span>
+                            <h3 class="fs-5 m-0">3D Art & Animation</h3>
+                        </div>
+                    </div>
+                </div>
+    
+                <div class="col">
+                    <div class="service-card ratio ratio-1x1 rounded-5 overflow-hidden">
+                        <div class="d-flex flex-column align-items-center justify-content-center text-center p-4">
+                            <span class="service-icon d-flex align-items-center justify-content-center rounded-4 mb-4">
+                                <i class="fa-solid fa-bug fs-4"></i>
+                            </span>
+                            <h3 class="fs-5 m-0">Game Testing</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
 
-
-
-
-        <section id="what-we-do"></section>
         <section id="our-team"></section>
         <section id="contact-us"></section>
     </main>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous">
-        </script>
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
 </body>
 
 </html>
