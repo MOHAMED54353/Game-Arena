@@ -52,3 +52,66 @@
 .service-card:hover .service-icon i {
     color: black;
 }
+
+.line {
+    width: 50%;
+    height: 3px;
+    background: linear-gradient(to right, transparent, var(--secondary-color), transparent);
+    box-shadow: 0 0 20px rgba(203, 254, 28, 0.6);
+}
+
+.logos-wrap {
+    background: radial-gradient(ellipse 45% 60% at 50% 35%, rgba(203, 254, 28, 0.3), transparent 70%);
+}
+
+.marquee {
+    overflow: hidden;
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+    mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+}
+
+.marquee-track {
+    display: flex;
+    width: max-content;
+    animation: marquee 25s linear infinite;
+}
+
+.marquee-reverse .marquee-track {
+    animation-direction: reverse;
+}
+
+.marquee:hover .marquee-track {
+    animation-play-state: paused;
+}
+
+.marquee-group {
+    flex-shrink: 0;
+    min-width: 100vw;
+    justify-content: space-around;
+}
+
+.logo-item {
+    width: 110px;
+    height: 100px;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+@keyframes marquee {
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+@media (max-width: 575px) {
+    .logo-item {
+        width: 6rem;
+        height: 6rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .marquee-track {
+        animation: none;
+    }
+}
