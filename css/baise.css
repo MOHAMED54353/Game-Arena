@@ -4,6 +4,10 @@ body {
     color: var(--primary-color);
 }
 
+::selection {
+    background-color: var(--secondary-color);
+    color: black;
+}
 
 section {
     padding: 6rem 0;
