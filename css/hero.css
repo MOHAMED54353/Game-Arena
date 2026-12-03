@@ -1,0 +1,72 @@
+#hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.85)), url(/imgs/hero/hero-bg.jpg) center/cover no-repeat;
+    /* min-height: calc(100svh - 72px); */
+    padding: 6.25rem 0;
+}
+
+#hero .container-fluid .row div h1 {
+    font-size: clamp(2rem, 4.5vw, 3.75rem);
+    font-weight: 700;
+    line-height: 1.25;
+    overflow-wrap: break-word;
+}
+
+#hero .container-fluid .row div h1 span {
+    color: var(--secondary-color);
+}
+
+#hero .container-fluid .row div p {
+    font-family: "Chakra Petch",
+        sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 30px;
+    color: var(--third-color);
+}
+
+.hero-img img {
+    display: block;
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border: 4px solid var(--secondary-color);
+}
+
+@media (min-width: 992px) {
+    #hero {
+        min-height: calc(100svh - 72px);
+    }
+}
+
+@media (max-width: 767px) {
+    #hero .container-fluid {
+
+        padding: 0 2rem;
+    }
+
+    #hero .container-fluid .row div h1 {
+        text-align: left;
+        font-size: 2rem;
+        line-height: 40px;
+    }
+
+    #hero .btn {
+        --bs-btn-padding-x: 1.5rem;
+        --bs-btn-padding-y: 1rem;
+        --bs-btn-font-size: 1rem;
+    }
+
+    #hero .hero-img {
+        margin-top: 2rem;
+    }
+}
+
+@media (max-width: 575px) {
+    #hero .d-flex.gap-3 {
+        flex-direction: column;
+    }
+
+    #hero .btn {
+        width: 100%;
+    }
+}

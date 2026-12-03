@@ -1,0 +1,19 @@
+.game-overlay {
+    font-family: "Chakra Petch", sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 16px;
+    /* background-color: rgba(0, 0, 0, 0.7); */
+    /* border-radius: 1rem; */
+
+    display: flex;
+    opacity: 0;
+    inset: 0;
+    overflow: hidden;
+    transition: opacity 0.3s ease;
+}
+
+.game-card:hover .game-overlay {
+    opacity: 1;
+    /* border: 2px solid var(--secondary-color); */
+}
