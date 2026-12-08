@@ -4,6 +4,10 @@ body {
     color: var(--primary-color);
 }
 
+a {
+    text-decoration: none;
+}
+
 ::selection {
     background-color: var(--secondary-color);
     color: black;
