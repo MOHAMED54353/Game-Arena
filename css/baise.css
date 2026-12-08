@@ -110,3 +110,24 @@ header p {
     font-weight: 700;
     line-height: 48px;
 }
+
+.form-label {
+    font-family: "Chakra Petch", sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 20px;
+    color: #d1d5dc;
+}
+
+.form-control {
+    padding: 12px 16px;
+
+}
+
+.form-control::placeholder {
+    color: var(--bs-secondary);
+    font-family: "Chakra Petch", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+}
