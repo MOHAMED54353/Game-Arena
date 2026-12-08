@@ -5,6 +5,7 @@ const sections = [
   ["what-we-do", "sections/what-we-do.html"],
   ["our-team", "sections/our-team.html"],
   ["contact", "sections/contact.html"],
+  ["footer", "components/footer.html"],
 ];
 
 async function loadSections() {
